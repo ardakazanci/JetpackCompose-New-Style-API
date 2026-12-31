@@ -58,10 +58,10 @@ The most important files for the Style API experiment are:
 
 ## Run
 
-Open the project in Android Studio and sync Gradle. The Gradle wrapper files aren't in the repository, so building from the terminal needs your own Gradle installation:
+Open the project in Android Studio and sync Gradle, or build from the terminal:
 
 ```bash
-gradle :app:assembleDebug
+./gradlew :app:assembleDebug
 ```
 
 The project uses the experimental Foundation Style API, so the opt-in is configured at the Gradle compiler level.
