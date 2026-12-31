@@ -1,4 +1,12 @@
-# Jetpack Compose New Style API
+# Jetpack Compose Style API Example
+
+<p>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin"></a>
+  <a href="https://developer.android.com/compose"><img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose"></a>
+  <img src="https://img.shields.io/badge/min_SDK-24-3DDC84?logo=android&amp;logoColor=white" alt="Minimum SDK 24">
+  <a href="https://github.com/sponsors/ardakazanci"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&amp;logoColor=white" alt="Sponsor on GitHub"></a>
+  <a href="https://buymeacoffee.com/ardakazanci"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&amp;logoColor=000000" alt="Support on Buy Me a Coffee"></a>
+</p>
 
 A small smart-home screen built to explore the new Jetpack Compose Foundation Style API.
 
@@ -50,10 +58,10 @@ The most important files for the Style API experiment are:
 
 ## Run
 
-Open the project in Android Studio and sync Gradle, or build from the terminal:
+Open the project in Android Studio and sync Gradle. The Gradle wrapper files aren't in the repository, so building from the terminal needs your own Gradle installation:
 
 ```bash
-./gradlew :app:assembleDebug
+gradle :app:assembleDebug
 ```
 
 The project uses the experimental Foundation Style API, so the opt-in is configured at the Gradle compiler level.
